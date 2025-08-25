@@ -1,0 +1,1466 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Segoe UI Emoji";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+.MsoChpDefault
+	{font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:107%;}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:72.0pt 72.0pt 72.0pt 72.0pt;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-IN>
+
+<div class=WordSection1>
+
+<p class=MsoNormal>&lt;!DOCTYPE html&gt;</p>
+
+<p class=MsoNormal>&lt;html lang=&quot;en&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;head&gt;</p>
+
+<p class=MsoNormal>    &lt;meta charset=&quot;UTF-8&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;meta name=&quot;viewport&quot;
+content=&quot;width=device-width, initial-scale=1.0&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;title&gt;Study Design Decision Tree - Ayurvedic
+Research&lt;/title&gt;</p>
+
+<p class=MsoNormal>    &lt;style&gt;</p>
+
+<p class=MsoNormal>        * {</p>
+
+<p class=MsoNormal>            margin: 0;</p>
+
+<p class=MsoNormal>            padding: 0;</p>
+
+<p class=MsoNormal>            box-sizing: border-box;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        body {</p>
+
+<p class=MsoNormal>            font-family: 'Segoe UI', Tahoma, Geneva,
+Verdana, sans-serif;</p>
+
+<p class=MsoNormal>            background: linear-gradient(135deg, #667eea 0%,
+#764ba2 100%);</p>
+
+<p class=MsoNormal>            min-height: 100vh;</p>
+
+<p class=MsoNormal>            padding: 20px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .container {</p>
+
+<p class=MsoNormal>            max-width: 1200px;</p>
+
+<p class=MsoNormal>            margin: 0 auto;</p>
+
+<p class=MsoNormal>            background: rgba(255, 255, 255, 0.95);</p>
+
+<p class=MsoNormal>            border-radius: 20px;</p>
+
+<p class=MsoNormal>            padding: 30px;</p>
+
+<p class=MsoNormal>            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);</p>
+
+<p class=MsoNormal>            backdrop-filter: blur(10px);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .header {</p>
+
+<p class=MsoNormal>            text-align: center;</p>
+
+<p class=MsoNormal>            margin-bottom: 30px;</p>
+
+<p class=MsoNormal>            padding-bottom: 20px;</p>
+
+<p class=MsoNormal>            border-bottom: 3px solid #667eea;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .header h1 {</p>
+
+<p class=MsoNormal>            color: #2c3e50;</p>
+
+<p class=MsoNormal>            font-size: 2.5em;</p>
+
+<p class=MsoNormal>            margin-bottom: 10px;</p>
+
+<p class=MsoNormal>            background: linear-gradient(135deg, #667eea,
+#764ba2);</p>
+
+<p class=MsoNormal>            -webkit-background-clip: text;</p>
+
+<p class=MsoNormal>            -webkit-text-fill-color: transparent;</p>
+
+<p class=MsoNormal>            background-clip: text;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .header p {</p>
+
+<p class=MsoNormal>            color: #666;</p>
+
+<p class=MsoNormal>            font-size: 1.1em;</p>
+
+<p class=MsoNormal>            font-style: italic;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .decision-container {</p>
+
+<p class=MsoNormal>            display: flex;</p>
+
+<p class=MsoNormal>            gap: 30px;</p>
+
+<p class=MsoNormal>            margin-top: 30px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .question-panel {</p>
+
+<p class=MsoNormal>            flex: 1;</p>
+
+<p class=MsoNormal>            background: #f8f9fa;</p>
+
+<p class=MsoNormal>            border-radius: 15px;</p>
+
+<p class=MsoNormal>            padding: 25px;</p>
+
+<p class=MsoNormal>            border: 2px solid #e9ecef;</p>
+
+<p class=MsoNormal>            transition: all 0.3s ease;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .question-panel.active {</p>
+
+<p class=MsoNormal>            border-color: #667eea;</p>
+
+<p class=MsoNormal>            box-shadow: 0 10px 30px rgba(102, 126, 234,
+0.2);</p>
+
+<p class=MsoNormal>            transform: translateY(-5px);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .results-panel {</p>
+
+<p class=MsoNormal>            flex: 1;</p>
+
+<p class=MsoNormal>            background: linear-gradient(135deg, #f8f9fa 0%,
+#e9ecef 100%);</p>
+
+<p class=MsoNormal>            border-radius: 15px;</p>
+
+<p class=MsoNormal>            padding: 25px;</p>
+
+<p class=MsoNormal>            border: 2px solid #dee2e6;</p>
+
+<p class=MsoNormal>            min-height: 400px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .question {</p>
+
+<p class=MsoNormal>            margin-bottom: 25px;</p>
+
+<p class=MsoNormal>            padding: 20px;</p>
+
+<p class=MsoNormal>            background: white;</p>
+
+<p class=MsoNormal>            border-radius: 12px;</p>
+
+<p class=MsoNormal>            border-left: 4px solid #667eea;</p>
+
+<p class=MsoNormal>            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);</p>
+
+<p class=MsoNormal>            transition: all 0.3s ease;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .question:hover {</p>
+
+<p class=MsoNormal>            transform: translateX(5px);</p>
+
+<p class=MsoNormal>            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .question h3 {</p>
+
+<p class=MsoNormal>            color: #2c3e50;</p>
+
+<p class=MsoNormal>            margin-bottom: 15px;</p>
+
+<p class=MsoNormal>            font-size: 1.2em;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .options {</p>
+
+<p class=MsoNormal>            display: grid;</p>
+
+<p class=MsoNormal>            gap: 10px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .option {</p>
+
+<p class=MsoNormal>            padding: 12px 16px;</p>
+
+<p class=MsoNormal>            background: #f8f9fa;</p>
+
+<p class=MsoNormal>            border: 2px solid #e9ecef;</p>
+
+<p class=MsoNormal>            border-radius: 8px;</p>
+
+<p class=MsoNormal>            cursor: pointer;</p>
+
+<p class=MsoNormal>            transition: all 0.3s ease;</p>
+
+<p class=MsoNormal>            position: relative;</p>
+
+<p class=MsoNormal>            overflow: hidden;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .option::before {</p>
+
+<p class=MsoNormal>            content: '';</p>
+
+<p class=MsoNormal>            position: absolute;</p>
+
+<p class=MsoNormal>            top: 0;</p>
+
+<p class=MsoNormal>            left: -100%;</p>
+
+<p class=MsoNormal>            width: 100%;</p>
+
+<p class=MsoNormal>            height: 100%;</p>
+
+<p class=MsoNormal>            background: linear-gradient(90deg, transparent,
+rgba(102, 126, 234, 0.1), transparent);</p>
+
+<p class=MsoNormal>            transition: left 0.5s;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .option:hover::before {</p>
+
+<p class=MsoNormal>            left: 100%;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .option:hover {</p>
+
+<p class=MsoNormal>            border-color: #667eea;</p>
+
+<p class=MsoNormal>            background: rgba(102, 126, 234, 0.05);</p>
+
+<p class=MsoNormal>            transform: scale(1.02);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .option.selected {</p>
+
+<p class=MsoNormal>            background: linear-gradient(135deg, #667eea,
+#764ba2);</p>
+
+<p class=MsoNormal>            color: white;</p>
+
+<p class=MsoNormal>            border-color: #667eea;</p>
+
+<p class=MsoNormal>            font-weight: bold;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .recommendation {</p>
+
+<p class=MsoNormal>            background: white;</p>
+
+<p class=MsoNormal>            border-radius: 12px;</p>
+
+<p class=MsoNormal>            padding: 25px;</p>
+
+<p class=MsoNormal>            margin-bottom: 20px;</p>
+
+<p class=MsoNormal>            border-left: 6px solid #28a745;</p>
+
+<p class=MsoNormal>            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);</p>
+
+<p class=MsoNormal>            opacity: 0;</p>
+
+<p class=MsoNormal>            transform: translateY(20px);</p>
+
+<p class=MsoNormal>            animation: fadeInUp 0.6s ease forwards;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        @keyframes fadeInUp {</p>
+
+<p class=MsoNormal>            to {</p>
+
+<p class=MsoNormal>                opacity: 1;</p>
+
+<p class=MsoNormal>                transform: translateY(0);</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .recommendation h3 {</p>
+
+<p class=MsoNormal>            color: #28a745;</p>
+
+<p class=MsoNormal>            margin-bottom: 15px;</p>
+
+<p class=MsoNormal>            font-size: 1.4em;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .recommendation-content {</p>
+
+<p class=MsoNormal>            color: #2c3e50;</p>
+
+<p class=MsoNormal>            line-height: 1.6;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .feasibility-check, .ethical-check {</p>
+
+<p class=MsoNormal>            background: white;</p>
+
+<p class=MsoNormal>            border-radius: 12px;</p>
+
+<p class=MsoNormal>            padding: 20px;</p>
+
+<p class=MsoNormal>            margin-bottom: 15px;</p>
+
+<p class=MsoNormal>            border-left: 6px solid #ffc107;</p>
+
+<p class=MsoNormal>            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .ethical-check {</p>
+
+<p class=MsoNormal>            border-left-color: #dc3545;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .check-title {</p>
+
+<p class=MsoNormal>            font-weight: bold;</p>
+
+<p class=MsoNormal>            margin-bottom: 10px;</p>
+
+<p class=MsoNormal>            color: #2c3e50;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .check-items {</p>
+
+<p class=MsoNormal>            display: grid;</p>
+
+<p class=MsoNormal>            gap: 8px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .check-item {</p>
+
+<p class=MsoNormal>            padding: 8px 12px;</p>
+
+<p class=MsoNormal>            background: #f8f9fa;</p>
+
+<p class=MsoNormal>            border-radius: 6px;</p>
+
+<p class=MsoNormal>            font-size: 0.9em;</p>
+
+<p class=MsoNormal>            color: #495057;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .reset-btn {</p>
+
+<p class=MsoNormal>            background: linear-gradient(135deg, #dc3545,
+#c82333);</p>
+
+<p class=MsoNormal>            color: white;</p>
+
+<p class=MsoNormal>            border: none;</p>
+
+<p class=MsoNormal>            padding: 12px 24px;</p>
+
+<p class=MsoNormal>            border-radius: 8px;</p>
+
+<p class=MsoNormal>            cursor: pointer;</p>
+
+<p class=MsoNormal>            font-size: 1em;</p>
+
+<p class=MsoNormal>            margin-top: 20px;</p>
+
+<p class=MsoNormal>            transition: all 0.3s ease;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .reset-btn:hover {</p>
+
+<p class=MsoNormal>            transform: translateY(-2px);</p>
+
+<p class=MsoNormal>            box-shadow: 0 6px 16px rgba(220, 53, 69, 0.3);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .progress-bar {</p>
+
+<p class=MsoNormal>            width: 100%;</p>
+
+<p class=MsoNormal>            height: 8px;</p>
+
+<p class=MsoNormal>            background: #e9ecef;</p>
+
+<p class=MsoNormal>            border-radius: 4px;</p>
+
+<p class=MsoNormal>            margin-bottom: 20px;</p>
+
+<p class=MsoNormal>            overflow: hidden;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .progress-fill {</p>
+
+<p class=MsoNormal>            height: 100%;</p>
+
+<p class=MsoNormal>            background: linear-gradient(135deg, #667eea,
+#764ba2);</p>
+
+<p class=MsoNormal>            width: 0%;</p>
+
+<p class=MsoNormal>            border-radius: 4px;</p>
+
+<p class=MsoNormal>            transition: width 0.5s ease;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .warning {</p>
+
+<p class=MsoNormal>            background: #fff3cd;</p>
+
+<p class=MsoNormal>            border: 1px solid #ffeaa7;</p>
+
+<p class=MsoNormal>            border-radius: 8px;</p>
+
+<p class=MsoNormal>            padding: 15px;</p>
+
+<p class=MsoNormal>            margin: 15px 0;</p>
+
+<p class=MsoNormal>            color: #856404;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .success {</p>
+
+<p class=MsoNormal>            background: #d4edda;</p>
+
+<p class=MsoNormal>            border: 1px solid #c3e6cb;</p>
+
+<p class=MsoNormal>            border-radius: 8px;</p>
+
+<p class=MsoNormal>            padding: 15px;</p>
+
+<p class=MsoNormal>            margin: 15px 0;</p>
+
+<p class=MsoNormal>            color: #155724;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>    &lt;/style&gt;</p>
+
+<p class=MsoNormal>&lt;/head&gt;</p>
+
+<p class=MsoNormal>&lt;body&gt;</p>
+
+<p class=MsoNormal>    &lt;div class=&quot;container&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;header&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;h1&gt;Study Design Decision Tree&lt;/h1&gt;</p>
+
+<p class=MsoNormal>            &lt;p&gt;Interactive Tool for Ayurvedic Research
+Design Selection&lt;/p&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        &lt;div class=&quot;progress-bar&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;progress-fill&quot;
+id=&quot;progressFill&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        &lt;div class=&quot;decision-container&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;question-panel&quot;
+id=&quot;questionPanel&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;div class=&quot;question&quot;
+id=&quot;question1&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;h3&gt;1. What is your primary
+research objective?&lt;/h3&gt;</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;options&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;option&quot;
+data-question=&quot;1&quot; data-value=&quot;efficacy&quot;&gt;</p>
+
+<p class=MsoNormal>                            Test efficacy/effectiveness of
+an Ayurvedic intervention</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;option&quot;
+data-question=&quot;1&quot; data-value=&quot;association&quot;&gt;</p>
+
+<p class=MsoNormal>                            Explore associations or risk
+factors</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;option&quot;
+data-question=&quot;1&quot; data-value=&quot;prevalence&quot;&gt;</p>
+
+<p class=MsoNormal>                            Determine prevalence or
+incidence of a condition</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;option&quot;
+data-question=&quot;1&quot; data-value=&quot;mechanism&quot;&gt;</p>
+
+<p class=MsoNormal>                            Understand mechanism of action
+or pathophysiology</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;option&quot;
+data-question=&quot;1&quot; data-value=&quot;description&quot;&gt;</p>
+
+<p class=MsoNormal>                            Describe characteristics or
+natural history</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                &lt;div class=&quot;question&quot;
+id=&quot;question2&quot; style=&quot;display: none;&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;h3&gt;2. Can you randomly assign
+participants to interventions?&lt;/h3&gt;</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;options&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;option&quot;
+data-question=&quot;2&quot; data-value=&quot;yes&quot;&gt;</p>
+
+<p class=MsoNormal>                            Yes - Random assignment is feasible
+and ethical</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;option&quot;
+data-question=&quot;2&quot; data-value=&quot;no&quot;&gt;</p>
+
+<p class=MsoNormal>                            No - Random assignment is not
+feasible or ethical</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                &lt;div class=&quot;question&quot;
+id=&quot;question3&quot; style=&quot;display: none;&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;h3&gt;3. What is your time
+perspective?&lt;/h3&gt;</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;options&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;option&quot;
+data-question=&quot;3&quot; data-value=&quot;prospective&quot;&gt;</p>
+
+<p class=MsoNormal>                            Prospective - Follow
+participants forward in time</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;option&quot;
+data-question=&quot;3&quot; data-value=&quot;retrospective&quot;&gt;</p>
+
+<p class=MsoNormal>                            Retrospective - Look back at
+existing data</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;option&quot;
+data-question=&quot;3&quot; data-value=&quot;cross-sectional&quot;&gt;</p>
+
+<p class=MsoNormal>                            Cross-sectional - Single point
+in time assessment</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                &lt;div class=&quot;question&quot;
+id=&quot;question4&quot; style=&quot;display: none;&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;h3&gt;4. Do you have a comparison
+group?&lt;/h3&gt;</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;options&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;option&quot;
+data-question=&quot;4&quot; data-value=&quot;control&quot;&gt;</p>
+
+<p class=MsoNormal>                            Yes - Control or comparison
+group available</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;option&quot;
+data-question=&quot;4&quot; data-value=&quot;no-control&quot;&gt;</p>
+
+<p class=MsoNormal>                            No - Single group study only</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                &lt;div class=&quot;question&quot;
+id=&quot;question5&quot; style=&quot;display: none;&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;h3&gt;5. What is your study duration
+and follow-up needs?&lt;/h3&gt;</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;options&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;option&quot;
+data-question=&quot;5&quot; data-value=&quot;short&quot;&gt;</p>
+
+<p class=MsoNormal>                            Short-term (&#8804;3 months) -
+Immediate effects</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;option&quot;
+data-question=&quot;5&quot; data-value=&quot;medium&quot;&gt;</p>
+
+<p class=MsoNormal>                            Medium-term (3-12 months) -
+Sustained effects</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;option&quot;
+data-question=&quot;5&quot; data-value=&quot;long&quot;&gt;</p>
+
+<p class=MsoNormal>                            Long-term (&gt;12 months) -
+Long-term outcomes</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                &lt;button class=&quot;reset-btn&quot;
+onclick=&quot;resetTool()&quot;&gt;Reset Assessment&lt;/button&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            &lt;div class=&quot;results-panel&quot;
+id=&quot;resultsPanel&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;h3 style=&quot;color: #2c3e50;
+margin-bottom: 20px;&quot;&gt;Recommended Study Design&lt;/h3&gt;</p>
+
+<p class=MsoNormal>                &lt;div id=&quot;recommendations&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;div style=&quot;text-align: center;
+color: #6c757d; padding: 50px 20px;&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;div style=&quot;font-size: 3em;
+margin-bottom: 20px;&quot;&gt;<span style='font-family:"Segoe UI Emoji",sans-serif'>&#128300;</span>&lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;p&gt;Complete the assessment
+questions to receive personalized study design recommendations for your
+Ayurvedic research project.&lt;/p&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/div&gt;</p>
+
+<p class=MsoNormal>    </p>
+
+<p class=MsoNormal>    &lt;script&gt;</p>
+
+<p class=MsoNormal>        const answers = {};</p>
+
+<p class=MsoNormal>        let currentQuestion = 1;</p>
+
+<p class=MsoNormal>        const totalQuestions = 5;</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        function updateProgress() {</p>
+
+<p class=MsoNormal>            const progress = (Object.keys(answers).length /
+totalQuestions) * 100;</p>
+
+<p class=MsoNormal>           
+document.getElementById('progressFill').style.width = progress + '%';</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        function selectOption(element) {</p>
+
+<p class=MsoNormal>            const question = element.dataset.question;</p>
+
+<p class=MsoNormal>            const value = element.dataset.value;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Remove previous selection for this question</p>
+
+<p class=MsoNormal>            const siblings =
+element.parentNode.querySelectorAll('.option');</p>
+
+<p class=MsoNormal>            siblings.forEach(sibling =&gt;
+sibling.classList.remove('selected'));</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Select current option</p>
+
+<p class=MsoNormal>            element.classList.add('selected');</p>
+
+<p class=MsoNormal>            answers[question] = value;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            updateProgress();</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Show next question or generate recommendation</p>
+
+<p class=MsoNormal>            setTimeout(() =&gt; {</p>
+
+<p class=MsoNormal>                if (question == 1) {</p>
+
+<p class=MsoNormal>                    if (value === 'efficacy') {</p>
+
+<p class=MsoNormal>                        showQuestion(2);</p>
+
+<p class=MsoNormal>                    } else if (value === 'association' ||
+value === 'prevalence') {</p>
+
+<p class=MsoNormal>                        showQuestion(3);</p>
+
+<p class=MsoNormal>                    } else {</p>
+
+<p class=MsoNormal>                        showQuestion(4);</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                } else if (question == 2) {</p>
+
+<p class=MsoNormal>                    if (value === 'yes') {</p>
+
+<p class=MsoNormal>                        showQuestion(5);</p>
+
+<p class=MsoNormal>                    } else {</p>
+
+<p class=MsoNormal>                        showQuestion(3);</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                } else if (question == 3) {</p>
+
+<p class=MsoNormal>                    showQuestion(4);</p>
+
+<p class=MsoNormal>                } else if (question == 4) {</p>
+
+<p class=MsoNormal>                    if (value === 'control') {</p>
+
+<p class=MsoNormal>                        showQuestion(5);</p>
+
+<p class=MsoNormal>                    } else {</p>
+
+<p class=MsoNormal>                        generateRecommendation();</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                } else if (question == 5) {</p>
+
+<p class=MsoNormal>                    generateRecommendation();</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            }, 500);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        function showQuestion(questionNumber) {</p>
+
+<p class=MsoNormal>            // Hide all questions</p>
+
+<p class=MsoNormal>            for (let i = 1; i &lt;= totalQuestions; i++) {</p>
+
+<p class=MsoNormal>                const q = document.getElementById(`question${i}`);</p>
+
+<p class=MsoNormal>                if (q) q.style.display = 'none';</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Show target question</p>
+
+<p class=MsoNormal>            const targetQuestion =
+document.getElementById(`question${questionNumber}`);</p>
+
+<p class=MsoNormal>            if (targetQuestion) {</p>
+
+<p class=MsoNormal>                targetQuestion.style.display = 'block';</p>
+
+<p class=MsoNormal>                targetQuestion.scrollIntoView({ behavior:
+'smooth' });</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            currentQuestion = questionNumber;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        function generateRecommendation() {</p>
+
+<p class=MsoNormal>            const resultsPanel =
+document.getElementById('recommendations');</p>
+
+<p class=MsoNormal>            let recommendation = '';</p>
+
+<p class=MsoNormal>            let studyDesign = '';</p>
+
+<p class=MsoNormal>            let description = '';</p>
+
+<p class=MsoNormal>            let feasibilityChecks = [];</p>
+
+<p class=MsoNormal>            let ethicalConsiderations = [];</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Determine study design based on answers</p>
+
+<p class=MsoNormal>            if (answers['1'] === 'efficacy') {</p>
+
+<p class=MsoNormal>                if (answers['2'] === 'yes') {</p>
+
+<p class=MsoNormal>                    studyDesign = 'Randomized Controlled
+Trial (RCT)';</p>
+
+<p class=MsoNormal>                    description = 'The gold standard for
+testing efficacy of Ayurvedic interventions. Participants are randomly assigned
+to treatment or control groups, minimizing bias and allowing for causal
+inference.';</p>
+
+<p class=MsoNormal>                    feasibilityChecks = [</p>
+
+<p class=MsoNormal>                        'Adequate sample size for
+statistical power',</p>
+
+<p class=MsoNormal>                        'Sufficient funding for extended
+study period',</p>
+
+<p class=MsoNormal>                        'Standardized intervention
+protocols',</p>
+
+<p class=MsoNormal>                        'Qualified research staff and
+infrastructure',</p>
+
+<p class=MsoNormal>                        'Participant recruitment strategy'</p>
+
+<p class=MsoNormal>                    ];</p>
+
+<p class=MsoNormal>                    ethicalConsiderations = [</p>
+
+<p class=MsoNormal>                        'Informed consent for
+randomization',</p>
+
+<p class=MsoNormal>                        'Equipoise between treatment arms',</p>
+
+<p class=MsoNormal>                        'Safety monitoring and stopping
+rules',</p>
+
+<p class=MsoNormal>                        'Access to standard care for control
+group',</p>
+
+<p class=MsoNormal>                        'Data and safety monitoring board'</p>
+
+<p class=MsoNormal>                    ];</p>
+
+<p class=MsoNormal>                } else {</p>
+
+<p class=MsoNormal>                    if (answers['3'] === 'prospective') {</p>
+
+<p class=MsoNormal>                        studyDesign = 'Prospective Cohort
+Study';</p>
+
+<p class=MsoNormal>                        description = 'Follows participants
+forward in time to observe treatment effects when randomization is not
+feasible. Useful for studying real-world effectiveness of Ayurvedic
+interventions.';</p>
+
+<p class=MsoNormal>                    } else {</p>
+
+<p class=MsoNormal>                        studyDesign = 'Retrospective Cohort
+Study';</p>
+
+<p class=MsoNormal>                        description = 'Analyzes existing
+data to compare outcomes between treated and untreated groups. Cost-effective
+but limited by data quality and potential confounding.';</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                    feasibilityChecks = [</p>
+
+<p class=MsoNormal>                        'Access to adequate patient
+records',</p>
+
+<p class=MsoNormal>                        'Clear exposure and outcome
+definitions',</p>
+
+<p class=MsoNormal>                        'Sufficient follow-up period',</p>
+
+<p class=MsoNormal>                        'Control for confounding variables',</p>
+
+<p class=MsoNormal>                        'Data quality assessment'</p>
+
+<p class=MsoNormal>                    ];</p>
+
+<p class=MsoNormal>                    ethicalConsiderations = [</p>
+
+<p class=MsoNormal>                        'Patient privacy and
+confidentiality',</p>
+
+<p class=MsoNormal>                        'Data use permissions',</p>
+
+<p class=MsoNormal>                        'Minimal risk to participants',</p>
+
+<p class=MsoNormal>                        'Fair selection of study population'</p>
+
+<p class=MsoNormal>                    ];</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            } else if (answers['1'] === 'association') {</p>
+
+<p class=MsoNormal>                if (answers['3'] === 'cross-sectional') {</p>
+
+<p class=MsoNormal>                    studyDesign = 'Cross-sectional Study';</p>
+
+<p class=MsoNormal>                    description = 'Examines associations at
+a single point in time. Useful for studying relationships between Ayurvedic
+constitutional types and disease patterns.';</p>
+
+<p class=MsoNormal>                } else if (answers['4'] === 'control') {</p>
+
+<p class=MsoNormal>                    studyDesign = 'Case-Control Study';</p>
+
+<p class=MsoNormal>                    description = 'Compares individuals with
+a condition to those without, looking back at exposures. Efficient for studying
+rare diseases or outcomes in Ayurvedic practice.';</p>
+
+<p class=MsoNormal>                } else {</p>
+
+<p class=MsoNormal>                    studyDesign = 'Descriptive Study';</p>
+
+<p class=MsoNormal>                    description = 'Describes patterns of
+disease or health outcomes without a comparison group. Useful for preliminary
+investigations in Ayurvedic research.';</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>                feasibilityChecks = [</p>
+
+<p class=MsoNormal>                    'Representative sample selection',</p>
+
+<p class=MsoNormal>                    'Standardized data collection tools',</p>
+
+<p class=MsoNormal>                    'Appropriate statistical analysis plan',</p>
+
+<p class=MsoNormal>                    'Control for selection bias'</p>
+
+<p class=MsoNormal>                ];</p>
+
+<p class=MsoNormal>                ethicalConsiderations = [</p>
+
+<p class=MsoNormal>                    'Voluntary participation',</p>
+
+<p class=MsoNormal>                    'Confidentiality protection',</p>
+
+<p class=MsoNormal>                    'Minimal burden on participants',</p>
+
+<p class=MsoNormal>                    'Cultural sensitivity in data
+collection'</p>
+
+<p class=MsoNormal>                ];</p>
+
+<p class=MsoNormal>            } else if (answers['1'] === 'prevalence') {</p>
+
+<p class=MsoNormal>                studyDesign = 'Cross-sectional Prevalence
+Study';</p>
+
+<p class=MsoNormal>                description = 'Determines the frequency of
+conditions or characteristics in a defined population at a specific time.
+Essential for understanding disease burden in Ayurvedic contexts.';</p>
+
+<p class=MsoNormal>                feasibilityChecks = [</p>
+
+<p class=MsoNormal>                    'Representative sampling strategy',</p>
+
+<p class=MsoNormal>                    'Standardized case definitions',</p>
+
+<p class=MsoNormal>                    'Adequate sample size for precision',</p>
+
+<p class=MsoNormal>                    'Quality control measures'</p>
+
+<p class=MsoNormal>                ];</p>
+
+<p class=MsoNormal>                ethicalConsiderations = [</p>
+
+<p class=MsoNormal>                    'Community engagement and consent',</p>
+
+<p class=MsoNormal>                    'Cultural appropriateness of
+assessments',</p>
+
+<p class=MsoNormal>                    'Result dissemination to participants',</p>
+
+<p class=MsoNormal>                    'Privacy protection in data handling'</p>
+
+<p class=MsoNormal>                ];</p>
+
+<p class=MsoNormal>            } else if (answers['1'] === 'mechanism') {</p>
+
+<p class=MsoNormal>                studyDesign = 'Experimental or Mechanistic
+Study';</p>
+
+<p class=MsoNormal>                description = 'Investigates biological
+mechanisms through controlled experiments. May include laboratory studies,
+pharmacokinetic studies, or detailed physiological assessments.';</p>
+
+<p class=MsoNormal>                feasibilityChecks = [</p>
+
+<p class=MsoNormal>                    'Laboratory facilities and equipment',</p>
+
+<p class=MsoNormal>                    'Specialized technical expertise',</p>
+
+<p class=MsoNormal>                    'Standardized protocols and procedures',</p>
+
+<p class=MsoNormal>                    'Quality assurance systems'</p>
+
+<p class=MsoNormal>                ];</p>
+
+<p class=MsoNormal>                ethicalConsiderations = [</p>
+
+<p class=MsoNormal>                    'Risk-benefit assessment for
+procedures',</p>
+
+<p class=MsoNormal>                    'Informed consent for invasive
+procedures',</p>
+
+<p class=MsoNormal>                    'Sample storage and future use
+policies',</p>
+
+<p class=MsoNormal>                    'International collaboration ethics'</p>
+
+<p class=MsoNormal>                ];</p>
+
+<p class=MsoNormal>            } else {</p>
+
+<p class=MsoNormal>                studyDesign = 'Descriptive Case Series';</p>
+
+<p class=MsoNormal>                description = 'Documents and describes
+characteristics, treatments, or outcomes in a series of cases. Useful for rare
+conditions or novel Ayurvedic interventions.';</p>
+
+<p class=MsoNormal>                feasibilityChecks = [</p>
+
+<p class=MsoNormal>                    'Systematic case identification',</p>
+
+<p class=MsoNormal>                    'Standardized data collection',</p>
+
+<p class=MsoNormal>                    'Adequate documentation systems',</p>
+
+<p class=MsoNormal>                    'Follow-up procedures'</p>
+
+<p class=MsoNormal>                ];</p>
+
+<p class=MsoNormal>                ethicalConsiderations = [</p>
+
+<p class=MsoNormal>                    'Patient consent for case reporting',</p>
+
+<p class=MsoNormal>                    'Anonymization of patient data',</p>
+
+<p class=MsoNormal>                    'Respectful presentation of cases',</p>
+
+<p class=MsoNormal>                    'Cultural sensitivity'</p>
+
+<p class=MsoNormal>                ];</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Generate warning if high-risk design</p>
+
+<p class=MsoNormal>            let warningMessage = '';</p>
+
+<p class=MsoNormal>            if (studyDesign.includes('RCT') &amp;&amp;
+(!answers['5'] || answers['5'] === 'long')) {</p>
+
+<p class=MsoNormal>                warningMessage = '&lt;div
+class=&quot;warning&quot;&gt;&lt;strong&gt;<span style='font-family:"Segoe UI Emoji",sans-serif'>&#9888;</span>&#65039;
+Complex Study Warning:&lt;/strong&gt; This design requires significant
+resources, expertise, and regulatory oversight. Consider pilot studies or
+simpler designs first.&lt;/div&gt;';</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Generate success message for appropriate
+designs</p>
+
+<p class=MsoNormal>            let successMessage = '';</p>
+
+<p class=MsoNormal>            if (studyDesign.includes('Cross-sectional') ||
+studyDesign.includes('Descriptive')) {</p>
+
+<p class=MsoNormal>                successMessage = '&lt;div
+class=&quot;success&quot;&gt;&lt;strong&gt;<span style='font-family:"Segoe UI Emoji",sans-serif'>&#9989;</span>
+Feasible Design:&lt;/strong&gt; This study design is well-suited for building
+evidence in Ayurvedic research with manageable resources.&lt;/div&gt;';</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            recommendation = `</p>
+
+<p class=MsoNormal>                &lt;div class=&quot;recommendation&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;h3&gt;Recommended Design:
+${studyDesign}&lt;/h3&gt;</p>
+
+<p class=MsoNormal>                    &lt;div
+class=&quot;recommendation-content&quot;&gt;</p>
+
+<p class=MsoNormal>                       
+&lt;p&gt;&lt;strong&gt;Description:&lt;/strong&gt; ${description}&lt;/p&gt;</p>
+
+<p class=MsoNormal>                        ${warningMessage}</p>
+
+<p class=MsoNormal>                        ${successMessage}</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                &lt;div
+class=&quot;feasibility-check&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;div
+class=&quot;check-title&quot;&gt;<span style='font-family:"Segoe UI Emoji",sans-serif'>&#128295;</span>
+Feasibility Checklist&lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;div
+class=&quot;check-items&quot;&gt;</p>
+
+<p class=MsoNormal>                        ${feasibilityChecks.map(item =&gt;
+`&lt;div class=&quot;check-item&quot;&gt;• ${item}&lt;/div&gt;`).join('')}</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                &lt;div class=&quot;ethical-check&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;div
+class=&quot;check-title&quot;&gt;<span style='font-family:"Segoe UI Emoji",sans-serif'>&#9878;</span>&#65039;
+Ethical Considerations&lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;div
+class=&quot;check-items&quot;&gt;</p>
+
+<p class=MsoNormal>                        ${ethicalConsiderations.map(item
+=&gt; `&lt;div class=&quot;check-item&quot;&gt;•
+${item}&lt;/div&gt;`).join('')}</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>            `;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            resultsPanel.innerHTML = recommendation;</p>
+
+<p class=MsoNormal>           
+document.getElementById('questionPanel').classList.add('active');</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        function resetTool() {</p>
+
+<p class=MsoNormal>            // Clear answers</p>
+
+<p class=MsoNormal>            Object.keys(answers).forEach(key =&gt; delete
+answers[key]);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Reset UI</p>
+
+<p class=MsoNormal>           
+document.querySelectorAll('.option').forEach(option =&gt; {</p>
+
+<p class=MsoNormal>                option.classList.remove('selected');</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Show first question only</p>
+
+<p class=MsoNormal>            for (let i = 1; i &lt;= totalQuestions; i++) {</p>
+
+<p class=MsoNormal>                const q =
+document.getElementById(`question${i}`);</p>
+
+<p class=MsoNormal>                if (q) q.style.display = i === 1 ? 'block' :
+'none';</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Reset results panel</p>
+
+<p class=MsoNormal>           
+document.getElementById('recommendations').innerHTML = `</p>
+
+<p class=MsoNormal>                &lt;div style=&quot;text-align: center;
+color: #6c757d; padding: 50px 20px;&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;div style=&quot;font-size: 3em;
+margin-bottom: 20px;&quot;&gt;<span style='font-family:"Segoe UI Emoji",sans-serif'>&#128300;</span>&lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;p&gt;Complete the assessment
+questions to receive personalized study design recommendations for your
+Ayurvedic research project.&lt;/p&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>            `;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Reset progress</p>
+
+<p class=MsoNormal>            updateProgress();</p>
+
+<p class=MsoNormal>           
+document.getElementById('questionPanel').classList.remove('active');</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        // Add click handlers</p>
+
+<p class=MsoNormal>        document.addEventListener('click', function(e) {</p>
+
+<p class=MsoNormal>            if (e.target.classList.contains('option')) {</p>
+
+<p class=MsoNormal>                selectOption(e.target);</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        });</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        // Initialize</p>
+
+<p class=MsoNormal>        updateProgress();</p>
+
+<p class=MsoNormal>    &lt;/script&gt;</p>
+
+<p class=MsoNormal>&lt;/body&gt;</p>
+
+<p class=MsoNormal>&lt;/html&gt;</p>
+
+</div>
+
+</body>
+
+</html>
