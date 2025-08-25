@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Design Decision Tree - Ayurvedic Research</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+        }
+        
+        .header h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .header p {
+            color: #666;
+            font-size: 1.1em;
+            font-style: italic;
+        }
+        
+        .decision-container {
+            display: flex;
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .question-panel {
+            flex: 1;
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 25px;
+            border: 2px solid #e9ecef;
+            transition: all 0.3s ease;
+        }
+        
+        .question-panel.active {
+            border-color: #667eea;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+            transform: translateY(-5px);
+        }
+        
+        .results-panel {
+            flex: 1;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-radius: 15px;
+            padding: 25px;
+            border: 2px solid #dee2e6;
+            min-height: 400px;
+        }
+        
+        .question {
+            margin-bottom: 25px;
+            padding: 20px;
+            background: white;
+            border-radius: 12px;
+            border-left: 4px solid #667eea;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .question:hover {
+            transform: translateX(5px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+        }
+        
+        .question h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+        
+        .options {
+            display: grid;
+            gap: 10px;
+        }
+        
+        .option {
+            padding: 12px 16px;
+            background: #f8f9fa;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .option::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(102, 126, 234, 0.1), transparent);
+            transition: left 0.5s;
+        }
+        
+        .option:hover::before {
+            left: 100%;
+        }
+        
+        .option:hover {
+            border-color: #667eea;
+            background: rgba(102, 126, 234, 0.05);
+            transform: scale(1.02);
+        }
+        
+        .option.selected {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border-color: #667eea;
+            font-weight: bold;
+        }
+        
+        .recommendation {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 6px solid #28a745;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.6s ease forwards;
+        }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .recommendation h3 {
+            color: #28a745;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+        }
+        
+        .recommendation-content {
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+        
+        .feasibility-check, .ethical-check {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-left: 6px solid #ffc107;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        
+        .ethical-check {
+            border-left-color: #dc3545;
+        }
+        
+        .check-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        
+        .check-items {
+            display: grid;
+            gap: 8px;
+        }
+        
+        .check-item {
+            padding: 8px 12px;
+            background: #f8f9fa;
+            border-radius: 6px;
+            font-size: 0.9em;
+            color: #495057;
+        }
+        
+        .reset-btn {
+            background: linear-gradient(135deg, #dc3545, #c82333);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .reset-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(220, 53, 69, 0.3);
+        }
+        
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: #e9ecef;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            width: 0%;
+            border-radius: 4px;
+            transition: width 0.5s ease;
+        }
+        
+        .warning {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            color: #856404;
+        }
+        
+        .success {
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            color: #155724;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Study Design Decision Tree</h1>
+            <p>Interactive Tool for Ayurvedic Research Design Selection</p>
+        </div>
+        
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+        
+        <div class="decision-container">
+            <div class="question-panel" id="questionPanel">
+                <div class="question" id="question1">
+                    <h3>1. What is your primary research objective?</h3>
+                    <div class="options">
+                        <div class="option" data-question="1" data-value="efficacy">
+                            Test efficacy/effectiveness of an Ayurvedic intervention
+                        </div>
+                        <div class="option" data-question="1" data-value="association">
+                            Explore associations or risk factors
+                        </div>
+                        <div class="option" data-question="1" data-value="prevalence">
+                            Determine prevalence or incidence of a condition
+                        </div>
+                        <div class="option" data-question="1" data-value="mechanism">
+                            Understand mechanism of action or pathophysiology
+                        </div>
+                        <div class="option" data-question="1" data-value="description">
+                            Describe characteristics or natural history
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="question" id="question2" style="display: none;">
+                    <h3>2. Can you randomly assign participants to interventions?</h3>
+                    <div class="options">
+                        <div class="option" data-question="2" data-value="yes">
+                            Yes - Random assignment is feasible and ethical
+                        </div>
+                        <div class="option" data-question="2" data-value="no">
+                            No - Random assignment is not feasible or ethical
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="question" id="question3" style="display: none;">
+                    <h3>3. What is your time perspective?</h3>
+                    <div class="options">
+                        <div class="option" data-question="3" data-value="prospective">
+                            Prospective - Follow participants forward in time
+                        </div>
+                        <div class="option" data-question="3" data-value="retrospective">
+                            Retrospective - Look back at existing data
+                        </div>
+                        <div class="option" data-question="3" data-value="cross-sectional">
+                            Cross-sectional - Single point in time assessment
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="question" id="question4" style="display: none;">
+                    <h3>4. Do you have a comparison group?</h3>
+                    <div class="options">
+                        <div class="option" data-question="4" data-value="control">
+                            Yes - Control or comparison group available
+                        </div>
+                        <div class="option" data-question="4" data-value="no-control">
+                            No - Single group study only
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="question" id="question5" style="display: none;">
+                    <h3>5. What is your study duration and follow-up needs?</h3>
+                    <div class="options">
+                        <div class="option" data-question="5" data-value="short">
+                            Short-term (≤3 months) - Immediate effects
+                        </div>
+                        <div class="option" data-question="5" data-value="medium">
+                            Medium-term (3-12 months) - Sustained effects
+                        </div>
+                        <div class="option" data-question="5" data-value="long">
+                            Long-term (>12 months) - Long-term outcomes
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="reset-btn" onclick="resetTool()">Reset Assessment</button>
+            </div>
+            
+            <div class="results-panel" id="resultsPanel">
+                <h3 style="color: #2c3e50; margin-bottom: 20px;">Recommended Study Design</h3>
+                <div id="recommendations">
+                    <div style="text-align: center; color: #6c757d; padding: 50px 20px;">
+                        <div style="font-size: 3em; margin-bottom: 20px;">🔬</div>
+                        <p>Complete the assessment questions to receive personalized study design recommendations for your Ayurvedic research project.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        const answers = {};
+        let currentQuestion = 1;
+        const totalQuestions = 5;
+        
+        function updateProgress() {
+            const progress = (Object.keys(answers).length / totalQuestions) * 100;
+            document.getElementById('progressFill').style.width = progress + '%';
+        }
+        
+        function selectOption(element) {
+            const question = element.dataset.question;
+            const value = element.dataset.value;
+            
+            // Remove previous selection for this question
+            const siblings = element.parentNode.querySelectorAll('.option');
+            siblings.forEach(sibling => sibling.classList.remove('selected'));
+            
+            // Select current option
+            element.classList.add('selected');
+            answers[question] = value;
+            
+            updateProgress();
+            
+            // Show next question or generate recommendation
+            setTimeout(() => {
+                if (question == 1) {
+                    if (value === 'efficacy') {
+                        showQuestion(2);
+                    } else if (value === 'association' || value === 'prevalence') {
+                        showQuestion(3);
+                    } else {
+                        showQuestion(4);
+                    }
+                } else if (question == 2) {
+                    if (value === 'yes') {
+                        showQuestion(5);
+                    } else {
+                        showQuestion(3);
+                    }
+                } else if (question == 3) {
+                    showQuestion(4);
+                } else if (question == 4) {
+                    if (value === 'control') {
+                        showQuestion(5);
+                    } else {
+                        generateRecommendation();
+                    }
+                } else if (question == 5) {
+                    generateRecommendation();
+                }
+            }, 500);
+        }
+        
+        function showQuestion(questionNumber) {
+            // Hide all questions
+            for (let i = 1; i <= totalQuestions; i++) {
+                const q = document.getElementById(`question${i}`);
+                if (q) q.style.display = 'none';
+            }
+            
+            // Show target question
+            const targetQuestion = document.getElementById(`question${questionNumber}`);
+            if (targetQuestion) {
+                targetQuestion.style.display = 'block';
+                targetQuestion.scrollIntoView({ behavior: 'smooth' });
+            }
+            
+            currentQuestion = questionNumber;
+        }
+        
+        function generateRecommendation() {
+            const resultsPanel = document.getElementById('recommendations');
+            let recommendation = '';
+            let studyDesign = '';
+            let description = '';
+            let feasibilityChecks = [];
+            let ethicalConsiderations = [];
+            
+            // Determine study design based on answers
+            if (answers['1'] === 'efficacy') {
+                if (answers['2'] === 'yes') {
+                    studyDesign = 'Randomized Controlled Trial (RCT)';
+                    description = 'The gold standard for testing efficacy of Ayurvedic interventions. Participants are randomly assigned to treatment or control groups, minimizing bias and allowing for causal inference.';
+                    feasibilityChecks = [
+                        'Adequate sample size for statistical power',
+                        'Sufficient funding for extended study period',
+                        'Standardized intervention protocols',
+                        'Qualified research staff and infrastructure',
+                        'Participant recruitment strategy'
+                    ];
+                    ethicalConsiderations = [
+                        'Informed consent for randomization',
+                        'Equipoise between treatment arms',
+                        'Safety monitoring and stopping rules',
+                        'Access to standard care for control group',
+                        'Data and safety monitoring board'
+                    ];
+                } else {
+                    if (answers['3'] === 'prospective') {
+                        studyDesign = 'Prospective Cohort Study';
+                        description = 'Follows participants forward in time to observe treatment effects when randomization is not feasible. Useful for studying real-world effectiveness of Ayurvedic interventions.';
+                    } else {
+                        studyDesign = 'Retrospective Cohort Study';
+                        description = 'Analyzes existing data to compare outcomes between treated and untreated groups. Cost-effective but limited by data quality and potential confounding.';
+                    }
+                    feasibilityChecks = [
+                        'Access to adequate patient records',
+                        'Clear exposure and outcome definitions',
+                        'Sufficient follow-up period',
+                        'Control for confounding variables',
+                        'Data quality assessment'
+                    ];
+                    ethicalConsiderations = [
+                        'Patient privacy and confidentiality',
+                        'Data use permissions',
+                        'Minimal risk to participants',
+                        'Fair selection of study population'
+                    ];
+                }
+            } else if (answers['1'] === 'association') {
+                if (answers['3'] === 'cross-sectional') {
+                    studyDesign = 'Cross-sectional Study';
+                    description = 'Examines associations at a single point in time. Useful for studying relationships between Ayurvedic constitutional types and disease patterns.';
+                } else if (answers['4'] === 'control') {
+                    studyDesign = 'Case-Control Study';
+                    description = 'Compares individuals with a condition to those without, looking back at exposures. Efficient for studying rare diseases or outcomes in Ayurvedic practice.';
+                } else {
+                    studyDesign = 'Descriptive Study';
+                    description = 'Describes patterns of disease or health outcomes without a comparison group. Useful for preliminary investigations in Ayurvedic research.';
+                }
+                feasibilityChecks = [
+                    'Representative sample selection',
+                    'Standardized data collection tools',
+                    'Appropriate statistical analysis plan',
+                    'Control for selection bias'
+                ];
+                ethicalConsiderations = [
+                    'Voluntary participation',
+                    'Confidentiality protection',
+                    'Minimal burden on participants',
+                    'Cultural sensitivity in data collection'
+                ];
+            } else if (answers['1'] === 'prevalence') {
+                studyDesign = 'Cross-sectional Prevalence Study';
+                description = 'Determines the frequency of conditions or characteristics in a defined population at a specific time. Essential for understanding disease burden in Ayurvedic contexts.';
+                feasibilityChecks = [
+                    'Representative sampling strategy',
+                    'Standardized case definitions',
+                    'Adequate sample size for precision',
+                    'Quality control measures'
+                ];
+                ethicalConsiderations = [
+                    'Community engagement and consent',
+                    'Cultural appropriateness of assessments',
+                    'Result dissemination to participants',
+                    'Privacy protection in data handling'
+                ];
+            } else if (answers['1'] === 'mechanism') {
+                studyDesign = 'Experimental or Mechanistic Study';
+                description = 'Investigates biological mechanisms through controlled experiments. May include laboratory studies, pharmacokinetic studies, or detailed physiological assessments.';
+                feasibilityChecks = [
+                    'Laboratory facilities and equipment',
+                    'Specialized technical expertise',
+                    'Standardized protocols and procedures',
+                    'Quality assurance systems'
+                ];
+                ethicalConsiderations = [
+                    'Risk-benefit assessment for procedures',
+                    'Informed consent for invasive procedures',
+                    'Sample storage and future use policies',
+                    'International collaboration ethics'
+                ];
+            } else {
+                studyDesign = 'Descriptive Case Series';
+                description = 'Documents and describes characteristics, treatments, or outcomes in a series of cases. Useful for rare conditions or novel Ayurvedic interventions.';
+                feasibilityChecks = [
+                    'Systematic case identification',
+                    'Standardized data collection',
+                    'Adequate documentation systems',
+                    'Follow-up procedures'
+                ];
+                ethicalConsiderations = [
+                    'Patient consent for case reporting',
+                    'Anonymization of patient data',
+                    'Respectful presentation of cases',
+                    'Cultural sensitivity'
+                ];
+            }
+            
+            // Generate warning if high-risk design
+            let warningMessage = '';
+            if (studyDesign.includes('RCT') && (!answers['5'] || answers['5'] === 'long')) {
+                warningMessage = '<div class="warning"><strong>⚠️ Complex Study Warning:</strong> This design requires significant resources, expertise, and regulatory oversight. Consider pilot studies or simpler designs first.</div>';
+            }
+            
+            // Generate success message for appropriate designs
+            let successMessage = '';
+            if (studyDesign.includes('Cross-sectional') || studyDesign.includes('Descriptive')) {
+                successMessage = '<div class="success"><strong>✅ Feasible Design:</strong> This study design is well-suited for building evidence in Ayurvedic research with manageable resources.</div>';
+            }
+            
+            recommendation = `
+                <div class="recommendation">
+                    <h3>Recommended Design: ${studyDesign}</h3>
+                    <div class="recommendation-content">
+                        <p><strong>Description:</strong> ${description}</p>
+                        ${warningMessage}
+                        ${successMessage}
+                    </div>
+                </div>
+                
+                <div class="feasibility-check">
+                    <div class="check-title">🔧 Feasibility Checklist</div>
+                    <div class="check-items">
+                        ${feasibilityChecks.map(item => `<div class="check-item">• ${item}</div>`).join('')}
+                    </div>
+                </div>
+                
+                <div class="ethical-check">
+                    <div class="check-title">⚖️ Ethical Considerations</div>
+                    <div class="check-items">
+                        ${ethicalConsiderations.map(item => `<div class="check-item">• ${item}</div>`).join('')}
+                    </div>
+                </div>
+            `;
+            
+            resultsPanel.innerHTML = recommendation;
+            document.getElementById('questionPanel').classList.add('active');
+        }
+        
+        function resetTool() {
+            // Clear answers
+            Object.keys(answers).forEach(key => delete answers[key]);
+            
+            // Reset UI
+            document.querySelectorAll('.option').forEach(option => {
+                option.classList.remove('selected');
+            });
+            
+            // Show first question only
+            for (let i = 1; i <= totalQuestions; i++) {
+                const q = document.getElementById(`question${i}`);
+                if (q) q.style.display = i === 1 ? 'block' : 'none';
+            }
+            
+            // Reset results panel
+            document.getElementById('recommendations').innerHTML = `
+                <div style="text-align: center; color: #6c757d; padding: 50px 20px;">
+                    <div style="font-size: 3em; margin-bottom: 20px;">🔬</div>
+                    <p>Complete the assessment questions to receive personalized study design recommendations for your Ayurvedic research project.</p>
+                </div>
+            `;
+            
+            // Reset progress
+            updateProgress();
+            document.getElementById('questionPanel').classList.remove('active');
+        }
+        
+        // Add click handlers
+        document.addEventListener('click', function(e) {
+            if (e.target.classList.contains('option')) {
+                selectOption(e.target);
+            }
+        });
+        
+        // Initialize
+        updateProgress();
+    </script>
+</body>
+</html>
